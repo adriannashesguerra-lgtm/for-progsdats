@@ -257,198 +257,198 @@ int [][] = a two-dimensional array, which is an array of arrays, allowing you to
 
 */
 
-// example of switch expression
-import java.util.Scanner;
-public class java_webinar_lectures {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+// // example of switch expression
+// import java.util.Scanner;
+// public class java_webinar_lectures {
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
 
-        int month;
-        boolean isTrue = true;
-        int day = 0;
-        while (isTrue) {
-            System.out.print("Enter month [1-12]: ");
-            month = sc.nextInt();
+//         int month;
+//         boolean isTrue = true;
+//         int day = 0;
+//         while (isTrue) {
+//             System.out.print("Enter month [1-12]: ");
+//             month = sc.nextInt();
                 
-            int year;
-            String calendar = switch (month) {
-                case 1 -> {
-                    day = 31;
-                    yield"January";
-                }
+//             int year;
+//             String calendar = switch (month) {
+//                 case 1 -> {
+//                     day = 31;
+//                     yield"January";
+//                 }
                 
-                case 2 -> {
-                    System.out.print("Enter year: ");
-                     year = sc.nextInt();   
-                    if ((year % 2 == 0) && (year % 200 == 0 || year % 100 != 0)) {
-                        day = 29;
-                    } else {
-                        day = 28;
-                    }
+//                 case 2 -> {
+//                     System.out.print("Enter year: ");
+//                      year = sc.nextInt();   
+//                     if ((year % 2 == 0) && (year % 200 == 0 || year % 100 != 0)) {
+//                         day = 29;
+//                     } else {
+//                         day = 28;
+//                     }
                     
-                    yield "February";
-                }
+//                     yield "February";
+//                 }
                 
-                case 3 -> { 
-                    day = 31;
-                    yield "March";
-                }
+//                 case 3 -> { 
+//                     day = 31;
+//                     yield "March";
+//                 }
                 
-                case 4 -> {
-                    day = 30;
-                    yield "April";
-                }
+//                 case 4 -> {
+//                     day = 30;
+//                     yield "April";
+//                 }
                     
-                case 5 -> {
-                    day = 31;
-                    yield "May";
-                }
+//                 case 5 -> {
+//                     day = 31;
+//                     yield "May";
+//                 }
                     
-                case 6 -> {
-                    day = 30;
-                    yield "June";
-                }
+//                 case 6 -> {
+//                     day = 30;
+//                     yield "June";
+//                 }
                     
-                case 7 -> {
-                    day = 31;
-                    yield "July";
-                }
+//                 case 7 -> {
+//                     day = 31;
+//                     yield "July";
+//                 }
                     
-                case 8 -> {
-                    day = 31;
-                    yield "August";
-                }
+//                 case 8 -> {
+//                     day = 31;
+//                     yield "August";
+//                 }
                     
-                case 9 -> {
-                    day = 30;
-                    yield "September";
-                }
+//                 case 9 -> {
+//                     day = 30;
+//                     yield "September";
+//                 }
                     
-                case 10 -> {
-                    day = 31;
-                    yield "October";
-                }
+//                 case 10 -> {
+//                     day = 31;
+//                     yield "October";
+//                 }
                     
-                case 11 -> {
-                    day = 30;
-                    yield "November";
-                }
+//                 case 11 -> {
+//                     day = 30;
+//                     yield "November";
+//                 }
                     
-                case 12 -> {
-                    day = 31;
-                    yield "December";
-                }
-                default -> {
-                    yield "Invalid month";
-                }
-            };
-            if (month > 12 || month < 1) {
-                System.out.println("Invalid input.");
-                isTrue = false;
-                break;
-            }
+//                 case 12 -> {
+//                     day = 31;
+//                     yield "December";
+//                 }
+//                 default -> {
+//                     yield "Invalid month";
+//                 }
+//             };
+//             if (month > 12 || month < 1) {
+//                 System.out.println("Invalid input.");
+//                 isTrue = false;
+//                 break;
+//             }
         
-            System.out.println(calendar + " has " + day + " days.");
+//             System.out.println(calendar + " has " + day + " days.");
                 
-            }
-        sc.close();     
-    }
-}
+//             }
+//         sc.close();     
+//     }
+// }
 
-// another ecample of switch expression
-public class java_webinar_lectures {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+// // another ecample of switch expression
+// public class java_webinar_lectures {
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
             
-        char passTypes;
-        boolean isTrue = true;
-        int routeZones, totalPassengers = 0;
-        double totalFare = 0.0;
+//         char passTypes;
+//         boolean isTrue = true;
+//         int routeZones, totalPassengers = 0;
+//         double totalFare = 0.0;
 
-        System.out.println("--- Commute Fare Calculator ---");
+//         System.out.println("--- Commute Fare Calculator ---");
             
-        while (isTrue) {
-            System.out.print("Enter zone [1-4] or 0 to exit: ");
-            routeZones = sc.nextInt();
-            sc.nextLine();
+//         while (isTrue) {
+//             System.out.print("Enter zone [1-4] or 0 to exit: ");
+//             routeZones = sc.nextInt();
+//             sc.nextLine();
 
-            if (routeZones == 0) {
-                break;
-            }
-            String routeNames = "";
+//             if (routeZones == 0) {
+//                 break;
+//             }
+//             String routeNames = "";
             
-            double baseFare = switch (routeZones) {
-                case 1 -> {
-                    routeNames = "Downtown";
-                    yield 13.0;
-                }
+//             double baseFare = switch (routeZones) {
+//                 case 1 -> {
+//                     routeNames = "Downtown";
+//                     yield 13.0;
+//                 }
 
-                case 2 -> {
-                    routeNames = "Suburban";
-                    yield 20.0;
-                }
+//                 case 2 -> {
+//                     routeNames = "Suburban";
+//                     yield 20.0;
+//                 }
 
-                case 3 -> {
-                    routeNames = "Highway";
-                    yield 35.0;
-                }
+//                 case 3 -> {
+//                     routeNames = "Highway";
+//                     yield 35.0;
+//                 }
 
-                case 4 -> {
-                    routeNames = "Airport Express";
-                    yield 50.0;
-                }
+//                 case 4 -> {
+//                     routeNames = "Airport Express";
+//                     yield 50.0;
+//                 }
 
-                default -> {
-                    System.out.println("Invalid zone");
-                    yield  -1.0;
-                }
-            };
+//                 default -> {
+//                     System.out.println("Invalid zone");
+//                     yield  -1.0;
+//                 }
+//             };
 
             
-            double finalFee = 0.0;
+//             double finalFee = 0.0;
 
-            if (baseFare == -1.0) {
-                continue;
-            }
+//             if (baseFare == -1.0) {
+//                 continue;
+//             }
 
-            System.out.print("Enter passenger type [R/S/E]:  ");
-            passTypes = sc.nextLine().trim().toUpperCase().charAt(0);
+//             System.out.print("Enter passenger type [R/S/E]:  ");
+//             passTypes = sc.nextLine().trim().toUpperCase().charAt(0);
             
-            if (passTypes == 'R') {
-                finalFee = baseFare;
-                if (routeZones == 4) {
-                    finalFee += 10.0;
-                }
-                totalPassengers += 1;
-            } else if (passTypes == 'S' || passTypes == 'E') {
-                finalFee = baseFare - (baseFare * 0.2);
-                totalPassengers += 1;
-            } else {
-                System.out.println("Invalid input");
-                continue;
-            }
-            totalFare += finalFee;
-            System.out.println("Route: " + routeNames  + " | Final Fare: " + finalFee + "\n");
-        }
-        System.out.println("Session ended.");
-        System.out.println("Total Passengers: " + totalPassengers);
-        System.out.println("Total Fare Calculated: " + totalFare);
+//             if (passTypes == 'R') {
+//                 finalFee = baseFare;
+//                 if (routeZones == 4) {
+//                     finalFee += 10.0;
+//                 }
+//                 totalPassengers += 1;
+//             } else if (passTypes == 'S' || passTypes == 'E') {
+//                 finalFee = baseFare - (baseFare * 0.2);
+//                 totalPassengers += 1;
+//             } else {
+//                 System.out.println("Invalid input");
+//                 continue;
+//             }
+//             totalFare += finalFee;
+//             System.out.println("Route: " + routeNames  + " | Final Fare: " + finalFee + "\n");
+//         }
+//         System.out.println("Session ended.");
+//         System.out.println("Total Passengers: " + totalPassengers);
+//         System.out.println("Total Fare Calculated: " + totalFare);
         
-        sc.close();
-    }
-}
+//         sc.close();
+//     }
+// }
 
-// example of for loop
-import java.util.Scanner;
-public class java_webinar_lectures {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a number: ");
-        int num = sc.nextInt();
-        System.out.println("Multiplication table of " + num + ":");
-        for (int i = 1; i <= 10; i++) {
-            System.out.println(num + " x " + i + " = " + (num * i));
-        }
-        sc.close();
-    }
-}
+// // example of for loop
+// import java.util.Scanner;
+// public class java_webinar_lectures {
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         System.out.print("Enter a number: ");
+//         int num = sc.nextInt();
+//         System.out.println("Multiplication table of " + num + ":");
+//         for (int i = 1; i <= 10; i++) {
+//             System.out.println(num + " x " + i + " = " + (num * i));
+//         }
+//         sc.close();
+//     }
+// }
